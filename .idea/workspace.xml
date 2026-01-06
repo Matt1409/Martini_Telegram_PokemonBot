@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cd7613d7-d22a-4195-a50c-df19ad53649b" name="Changes" comment="Ora dovrebbe funzionare">
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -76,7 +76,31 @@
       <option name="project" value="LOCAL" />
       <updated>1767733934073</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Ora dovrebbe funzionare">
+      <option name="closed" value="true" />
+      <created>1767734024993</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1767734024993</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Ora dovrebbe funzionare">
+      <option name="closed" value="true" />
+      <created>1767734075580</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1767734075580</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Ora dovrebbe funzionare">
+      <option name="closed" value="true" />
+      <created>1767734100449</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1767734100449</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
