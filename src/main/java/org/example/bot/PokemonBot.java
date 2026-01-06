@@ -13,7 +13,7 @@ public class PokemonBot implements LongPollingSingleThreadUpdateConsumer {
     private final OkHttpTelegramClient client;
 
     public PokemonBot() {
-        this.client = new OkHttpTelegramClient(BotConfig.BOT_TOKEN);
+        this.client = new OkHttpTelegramClient(BotConfig.get("BOT_TOKEN"));
     }
 
     @Override
