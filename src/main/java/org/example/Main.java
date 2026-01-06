@@ -15,13 +15,13 @@ public class Main {
         try (TelegramBotsLongPollingApplication app = new TelegramBotsLongPollingApplication()) {
             app.registerBot(botToken, new PokemonBot());
 
-            System.out.println("✅ Bot avviato correttamente!");
-            System.out.println("📊 Database inizializzato");
-            System.out.println("🤖 In attesa di messaggi...");
+            System.out.println("Bot funzionante");
+            System.out.println("Database funzionante");
+            System.out.println("Scrivi qualcosa");
             Thread.currentThread().join();
 
         } catch (Exception e) {
-            System.err.println("❌ Errore nell'avvio del bot:");
+            System.err.println("Errore");
             e.printStackTrace();
         }
     }
